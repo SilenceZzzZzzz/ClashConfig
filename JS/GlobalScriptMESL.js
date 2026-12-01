@@ -130,7 +130,7 @@ function main(config) {
 
     const fixed = {
         "mixed-port": 7890,
-        "allow-lan": false,
+        "allow-lan": true,
         "bind-address": "*",
         "mode": "rule",
         "log-level": "info",
