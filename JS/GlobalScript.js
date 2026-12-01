@@ -137,7 +137,7 @@ function main(config) {
         "external-controller": "127.0.0.1:9090",
         "unified-delay": true,
         "tcp-concurrent": true,
-        "ipv6": true,
+        "ipv6": false,
 
         "tun": {
             "enable": true,
@@ -154,7 +154,7 @@ function main(config) {
         "dns": {
             "enable": true,
             "respect-rules": true,
-            "ipv6": true,
+            "ipv6": false,
             "prefer-h3": false,
             "enhanced-mode": "fake-ip",
             "fake-ip-range": "198.18.0.1/16",
