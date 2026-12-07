@@ -208,14 +208,14 @@ function main(config) {
                     "120.53.53.53"
                 ],
 
-                "geosite:cn": [
+                "rule-set:ChinaMax_Domain": [
                     "https://dns.alidns.com/dns-query",
                     "https://doh.pub/dns-query"
                 ]
             },
 
             "fake-ip-filter": [
-                "geosite:cn",
+                "rule-set:ChinaMax_Domain",
                 "*.lan",
                 "*.linksys.com",
                 "*.linksyssmartwifi.com",
