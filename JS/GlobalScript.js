@@ -1099,7 +1099,6 @@ function main(config) {
 
         // Google
         "RULE-SET,Google_Domain,Google",
-        "DOMAIN-KEYWORD,google,Google",
         "DOMAIN-SUFFIX,googleapis.com,Google",
 
         // X
