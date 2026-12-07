@@ -138,6 +138,8 @@ function main(config) {
         "unified-delay": true,
         "tcp-concurrent": true,
         "ipv6": false,
+        "geo-auto-update": true,
+        "geo-update-interval": 24,
 
         "tun": {
             "enable": true,
