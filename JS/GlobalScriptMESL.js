@@ -217,6 +217,7 @@ function main(config) {
             },
 
             "fake-ip-filter": [
+                "geosite:cn",
                 "*.lan",
                 "*.linksys.com",
                 "*.linksyssmartwifi.com",
