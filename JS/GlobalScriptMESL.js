@@ -178,6 +178,14 @@ function main(config) {
                 "https://radar.rlose.com/api-query"
             ],
 
+            //部分机场会要求私有DNS解析节点域名
+            //配置机场私有DNS时删除 null, 并按以下格式书写。
+            /*
+            "proxy-server-nameserver-policy": {
+                "+.你的机场节点域名.com": "https://机场指定DNS/dns-query",
+                "+.你的节点域名.net": "tls://机场指定DNS:853"
+            },
+            */
             "proxy-server-nameserver-policy": null,
 
             "proxy-server-nameserver": [
