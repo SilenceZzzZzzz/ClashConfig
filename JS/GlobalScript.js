@@ -211,6 +211,11 @@ function main(config) {
                 "doh.pub": [
                     "1.12.12.12",
                     "120.53.53.53"
+                ],
+
+                "geosite:cn": [
+                    "https://dns.alidns.com/dns-query",
+                    "https://doh.pub/dns-query"
                 ]
             },
 
