@@ -1206,7 +1206,7 @@ function main(config) {
         // 中国大陆
         //"GEOSITE,CN,DIRECT",
         "RULE-SET,ChinaMax_Domain,DIRECT",
-        "GEOIP,CN,DIRECT,no-resolve",
+        "GEOIP,CN,DIRECT",
 
         // 最终兜底
         "MATCH,🔘 PROXY-Gate"
