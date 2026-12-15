@@ -5,7 +5,7 @@ var TARGET_KEYS = [
     "uniqueIdentifier"
 ];
 
-var NEW_ID = "6cb3aef7-1c83-48e6-a54d-7b2a335555e2";
+var NEW_ID = "e80ee9ef-827f-4578-afcd-8d88ff5f2808";
 
 var body = $request.body;
 
