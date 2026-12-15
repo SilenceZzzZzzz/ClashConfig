@@ -1001,7 +1001,7 @@ function main(config) {
 
     fixed.rules = [
         // 自定义
-        "DOMAIN-SUFFIX,moniepoint.com,🇺🇸 US-Auto",
+        "DOMAIN-SUFFIX,script.com,🇺🇸 US-Auto",
         "DOMAIN-SUFFIX,teamapt.com,🇺🇸 US-Auto",
         "DOMAIN-SUFFIX,monnify.com,🇺🇸 US-Auto",
 
