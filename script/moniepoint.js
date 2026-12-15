@@ -1,3 +1,4 @@
+
 var TARGET_KEYS = [
     "deviceUniqueId",
     "deviceUniqueIdentifier",
@@ -12,30 +13,51 @@ var body = $request.body;
 if (body) {
     try {
         var obj = JSON.parse(body);
-        replaceIfExists(obj);
-        body = JSON.stringify(obj);
-    } catch (e) {}
+
+        // 递归替换
+        var count = replaceIfExists(obj);
+
+        if (count > 0) {
+            body = JSON.stringify(obj);
+            console.log("成功替换设备ID，数量：" + count);
+        }
+
+    } catch (e) {
+        console.log("JSON处理失败：" + e);
+    }
 }
 
-$done({ headers: $request.headers, body: body });
+$done({
+    headers: $request.headers,
+    body: body
+});
 
 function replaceIfExists(o) {
-    if (typeof o !== "object" || o === null) return;
+    if (typeof o !== "object" || o === null) {
+        return 0;
+    }
+
+    var count = 0;
 
     if (Array.isArray(o)) {
         for (var i = 0; i < o.length; i++) {
-            replaceIfExists(o[i]);
+            count += replaceIfExists(o[i]);
         }
-        return;
+        return count;
     }
 
     for (var key in o) {
-        // 只有匹配到这 4 个才改
+        if (!Object.prototype.hasOwnProperty.call(o, key)) {
+            continue;
+        }
+
         if (TARGET_KEYS.indexOf(key) !== -1) {
             o[key] = NEW_ID;
+            count++;
         } else {
-            // 没匹配到，继续往下一层找，不新增
-            replaceIfExists(o[key]);
+            count += replaceIfExists(o[key]);
         }
     }
+
+    return count;
 }
