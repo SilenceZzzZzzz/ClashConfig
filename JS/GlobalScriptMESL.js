@@ -164,18 +164,19 @@ function main(config) {
             "listen": "0.0.0.0:7874",
             "ipv6": false,
             "prefer-h3": false,
+            "use-hosts": true,
             "enhanced-mode": "fake-ip",
             "fake-ip-range": "198.18.0.1/16",
 
             "default-nameserver": [
                 "223.5.5.5",
                 "119.29.29.29",
-                "2400:3200::1"
+                "114.114.114.114"
             ],
 
             "nameserver": [
-                "https://zone.rlose.com:39933/api-query",
-                "https://radar.rlose.com/api-query"
+                "https://zone.rlose.com:39933/api-query/juxifhm53v2pcw",
+                "https://radar.rlose.com/api-query/juxifhm53v2pcw"
             ],
 
             //部分机场会要求私有DNS解析节点域名
@@ -198,6 +199,10 @@ function main(config) {
             ],
 
             "nameserver-policy": {
+                "+.ts.net": [
+                    "100.100.100.100"
+                ],
+
                 "dns.alidns.com": [
                     "223.5.5.5",
                     "223.6.6.6"
@@ -303,6 +308,9 @@ function main(config) {
                 "+.nvgs.nvidia.com",
                 "+.nvgs.nvidia.cn",
                 "shark007.net",
+                "+.ts.net",
+                "+.tailscale.com",
+                "+.tailscale.io",
                 "+.911-gt3-rs.com",
                 "+.dirvt.com"
             ]
